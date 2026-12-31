@@ -1,0 +1,5 @@
+{"schemaVersion":1,"id":"pocketphone","version":"${version}","name":"Pocket Phone","description":"A working smartphone inside Minecraft: FaceTime, voice calls, messages, camera, music and games.","license":"CC0-1.0","icon":"assets/pocketphone/icon.png","environment":"*",
+"entrypoints":{"main":["com.pocketphone.Common"],"client":["com.pocketphone.PhoneClient"],"modmenu":["com.pocketphone.ModMenuIntegration"]},
+"mixins":[{"config":"pocketphone.mixins.json","environment":"client"}],
+"suggests":{"modmenu":"*"},
+"depends":{"fabricloader":">=0.19.3","minecraft":"~26.2","java":">=25","fabric-api":"*"}}
